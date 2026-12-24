@@ -1,0 +1,1 @@
+import{an as r,j as s}from"./index-CAnPR947.js";function o({status:a}){const{label:e,icon:t,tone:n}=r[a];return s.jsxs("span",{className:`status-badge tone-${n}`,children:[s.jsx("i",{className:`bi ${t}`,"aria-hidden":"true"})," ",e]})}export{o as O};

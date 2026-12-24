@@ -1,0 +1,1 @@
+import{av as r}from"./index-CAnPR947.js";const t=a=>r.get(`/farmers/${a}`),m=()=>r.get("/farmers/me/dashboard"),i=a=>r.get("/farmers/me/analytics",{params:{days:a}}),n=a=>r.get("/admin/farmers",{params:{status:a}}),o=(a,s)=>r.patch(`/admin/farmers/${a}/verification`,s);export{m as a,i as b,t as g,n as l,o as v};

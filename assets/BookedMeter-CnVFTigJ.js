@@ -1,0 +1,1 @@
+import{j as s,n as a}from"./index-CAnPR947.js";function i({booked:n,expected:r}){const o=r?Math.min(100,Math.round(n/r*100)):0;return s.jsxs("div",{className:"booked-meter",children:[s.jsxs("span",{children:[a(n)," of ",a(r)," booked"]}),s.jsx("div",{"aria-hidden":"true",children:s.jsx("span",{style:{width:`${o}%`}})})]})}export{i as B};

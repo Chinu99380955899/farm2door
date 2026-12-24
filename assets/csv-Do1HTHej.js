@@ -1,0 +1,2 @@
+const s=t=>{if(t==null)return"";if(typeof t=="number")return String(t);let e=String(t);return/^[=+\-@\t\r]/.test(e)&&(e=`'${e}`),/[",\r\n]/.test(e)?`"${e.replace(/"/g,'""')}"`:e},d=(t,e)=>[t.map(([n])=>s(n)),...e.map(n=>t.map(([,r])=>s(r(n))))].map(n=>n.join(",")).join(`\r
+`),i=(t,e,n)=>{const r=new Blob(["\uFEFF",d(e,n)],{type:"text/csv;charset=utf-8"}),c=URL.createObjectURL(r),o=document.createElement("a");o.href=c,o.download=t,document.body.append(o),o.click(),o.remove(),setTimeout(()=>URL.revokeObjectURL(c),0)};export{i as d};

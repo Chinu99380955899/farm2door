@@ -1,0 +1,1 @@
+import{av as a}from"./index-CAnPR947.js";const c=()=>a.get("/admin/dashboard"),n=s=>a.get("/admin/users",{params:s}),r=(s,t)=>a.patch(`/admin/users/${s}/status`,{active:t}),d=()=>a.get("/admin/produce"),o=(s,t)=>a.post(`/admin/orders/${s}/cancel`,{reason:t});export{d as a,o as c,c as g,n as l,r as s};

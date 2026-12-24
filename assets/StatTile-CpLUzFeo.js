@@ -1,0 +1,1 @@
+import{j as s,o as i}from"./index-CAnPR947.js";function r({to:e,label:n,value:t,note:a}){return s.jsxs(i,{to:e,className:"panel stat-tile",children:[s.jsx("span",{children:n}),s.jsx("b",{children:t}),s.jsx("small",{children:a})]})}export{r as S};

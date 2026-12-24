@@ -1,0 +1,1 @@
+import{av as o}from"./index-CAnPR947.js";const a=()=>o.get("/quotations"),n=t=>o.post("/quotations",t),c=t=>o.post(`/quotations/${t}/close`),u=(t,s)=>o.post(`/quotations/${t}/quotes`,s),i=(t,s)=>o.post(`/quotes/${t}/accept`,s),p=t=>o.post(`/quotes/${t}/decline`);export{i as a,c,p as d,a as l,n as r,u as s};
